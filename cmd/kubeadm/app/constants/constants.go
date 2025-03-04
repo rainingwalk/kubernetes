@@ -485,10 +485,12 @@ var (
 	ControlPlaneComponents = []string{KubeAPIServer, KubeControllerManager, KubeScheduler}
 
 	// MinimumControlPlaneVersion specifies the minimum control plane version kubeadm can deploy
-	MinimumControlPlaneVersion = getSkewedKubernetesVersion(-1)
+	// MinimumControlPlaneVersion = getSkewedKubernetesVersion(-1)
+	MinimumControlPlaneVersion = getSkewedKubernetesVersion(-15)
 
 	// MinimumKubeletVersion specifies the minimum version of kubelet which kubeadm supports
-	MinimumKubeletVersion = getSkewedKubernetesVersion(-3)
+	// MinimumKubeletVersion = getSkewedKubernetesVersion(-3)
+	MinimumKubeletVersion = getSkewedKubernetesVersion(-15)
 
 	// CurrentKubernetesVersion specifies current Kubernetes version supported by kubeadm
 	CurrentKubernetesVersion = getSkewedKubernetesVersion(0)
