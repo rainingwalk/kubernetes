@@ -28,13 +28,13 @@ import (
 
 const (
 	// MaximumAllowedMinorVersionUpgradeSkew describes how many minor versions kubeadm can upgrade the control plane version in one go
-	MaximumAllowedMinorVersionUpgradeSkew = 1
+	MaximumAllowedMinorVersionUpgradeSkew = 20
 
 	// MaximumAllowedMinorVersionDowngradeSkew describes how many minor versions kubeadm can upgrade the control plane version in one go
-	MaximumAllowedMinorVersionDowngradeSkew = 1
+	MaximumAllowedMinorVersionDowngradeSkew = 20
 
 	// MaximumAllowedMinorVersionKubeletSkew describes how many minor versions the control plane version and the kubelet can skew in a kubeadm cluster
-	MaximumAllowedMinorVersionKubeletSkew = 3
+	MaximumAllowedMinorVersionKubeletSkew = 20
 )
 
 // VersionSkewPolicyErrors describes version skew errors that might be seen during the validation process in EnforceVersionPolicies
